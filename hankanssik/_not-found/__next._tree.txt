@@ -1,4 +1,4 @@
-:HL["/app-previews/hankanssik/_next/static/chunks/3gadrkucvpwju.css","style"]
+:HL["/app-previews/hankanssik/_next/static/chunks/213k4av2_5the.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"Zx2eytVyh0GZ8dg0kZWyl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gi9YB3ApvDT8IMb69e6-L","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
